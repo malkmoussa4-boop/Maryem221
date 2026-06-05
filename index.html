@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="langToggle" class="lang-btn" aria-label="Switch language">عربي</button>
+<button id="muteBtn" class="mute-btn" type="button" aria-label="Mute music">🔊</button>
+<audio id="bgMusic" src="WhatsApp Video 2026-06-05 at 1.49.21 AM.mp3" preload="auto"></audio>
+
+<div class="stars"></div>
+
+<div id="intro">
+    <div class="intro-box">
+        <div class="logo">✦</div>
+        <h1 id="introTitle" data-en="Aly & Maryam Wedding" data-ar="زفاف علي ومريم">Aly & Maryam's Wedding</h1>
+        <button id="openBtn">
+            <span id="openBtnText" data-en="Open Invitation" data-ar="افتح الدعوة">Open Invitation</span>
+        </button>
+    </div>
+</div>
+
+<main id="website">
+    <section class="hero" id="home">
+        <h1 class="name" id="name" data-en="Aly & Maryam" data-ar="علي ومريم">Aly & Maryam</h1>
+        <p class="welcome" id="welcome" data-en="Together with our families, we invite you to celebrate our wedding." data-ar="مع عائلتينا, ندعوكم للاحتفال بزفافنا.">Together with our families, we invite you to celebrate our wedding.</p>
+    </section>
+
+    <section class="date-section">
+        <div class="date-card">
+            <span id="monthSpan" data-en="JULY" data-ar="يوليو">JULY</span>
+            <h2 id="dateNumber">22</h2>
+            <span id="yearSpan" data-en="2026" data-ar="2026">2026</span>
+        </div>
+    </section>
+
+    <section class="countdown">
+        <h3 id="countdownHeading" data-en="Countdown to the wedding" data-ar="العد التنازلي للفرح">Countdown to the wedding</h3>
+        <div class="countdown-grid">
+            <div class="countdown-item">
+                <div class="count-value" id="days">00</div>
+                <div class="count-label" id="daysLabel" data-en="Days" data-ar="أيام">Days</div>
+            </div>
+            <div class="countdown-item">
+                <div class="count-value" id="hours">00</div>
+                <div class="count-label" id="hoursLabel" data-en="Hours" data-ar="ساعات">Hours</div>
+            </div>
+            <div class="countdown-item">
+                <div class="count-value" id="minutes">00</div>
+                <div class="count-label" id="minutesLabel" data-en="Minutes" data-ar="دقائق">Minutes</div>
+            </div>
+            <div class="countdown-item">
+                <div class="count-value" id="seconds">00</div>
+                <div class="count-label" id="secondsLabel" data-en="Seconds" data-ar="ثواني">Seconds</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="details" id="details">
+        <h3 id="detailsHeading" data-en="Wedding Details" data-ar="تفاصيل الزفاف">Wedding Details</h3>
+        <div class="info">
+            <div class="item" id="item1" data-en="22 July 2026" data-ar="22 يوليو 2026">22 July 2026</div>
+            <div class="item" id="item2" data-en="7:00 PM" data-ar="7:00 مساءً">7:00 PM</div>
+            <div class="item" id="item3" data-en="Grand Sea Rena Hall Alexandria" data-ar="قاعة جراند سيرينا بالإسكندرية">Grand Sea Rena Hall Alexandria</div>
+        </div>
+    </section>
+
+    <div class="story">
+        <h3 id="storyHeading" data-en="Our Story" data-ar="قصتنا">Our Story</h3>
+        <p id="storyText" data-en="We are delighted to invite you to share this special day with us. Your presence will make our celebration even more memorable." data-ar="يسعدنا دعوتكم لمشاركة هذا اليوم المميز معنا. سيجعل وجودكم احتفالنا أكثر تميزًا.">We are delighted to invite you to share this special day with us. Your presence will make our celebration even more memorable.</p>
+    </div>
+
+    <section class="map-section" id="map">
+        <h3 id="mapHeading" data-en="Location Map" data-ar="خريطة الموقع">Location Map</h3>
+        <p id="mapSubtitle" data-en="Open the exact venue location in Google Maps." data-ar="افتح موقع المكان الدقيق على خرائط Google.">Open the exact venue location in Google Maps.</p>
+        <div class="map-container">
+            <a id="mapFrame" href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Open Google Maps location</a>
+        </div>
+
+        <div class="message-box" id="message">
+            <h3 id="messageBoxTitle" data-en="Leave a message" data-ar="اترك رسالة">Leave a message</h3>
+            <p id="messageBoxText" data-en="Write your name and a sweet message for us." data-ar="اكتب اسمك ورسالة لطيفة لنا.">Write your name and a sweet message for us.</p>
+            <form id="guestForm" class="guest-form">
+                <input id="guestName" type="text" placeholder="Your name" data-en-placeholder="Your name" data-ar-placeholder="اسمك" aria-label="Your name" required>
+                <textarea id="guestMessage" rows="4" placeholder="Write your message here..." data-en-placeholder="Write your message here..." data-ar-placeholder="اكتب رسالتك هنا..." aria-label="Your message" required></textarea>
+                <div class="form-actions">
+                    <button id="sendMessageBtn" type="submit" data-en="Send" data-ar="إرسال">Send</button>
+                </div>
+            </form>
+            <p id="guestStatus" class="guest-status"></p>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
